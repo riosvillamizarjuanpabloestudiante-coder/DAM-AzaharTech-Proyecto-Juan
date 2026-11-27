@@ -12,6 +12,7 @@ En AzaharTech se adopta el marco de trabajo ágil **Scrum** para gestionar el de
 
 ---
 
+
 ## 2. Roles del equipo Scrum
 * **Product Owner (Propietario del Producto):** Define la visión del proyecto, establece las prioridades del negocio y gestiona el *Product Backlog* asegurando que el desarrollo aporte el máximo valor al cliente.
 * **Scrum Master:** Vela por el cumplimiento de la metodología Scrum, facilita la comunicación y elimina impedimentos técnicos u organizativos que bloqueen al equipo.
@@ -30,4 +31,4 @@ En AzaharTech se adopta el marco de trabajo ágil **Scrum** para gestionar el de
 1. **Sprint Planning (Planificación):** Sesión inicial donde se define el objetivo del Sprint y se seleccionan las tareas a realizar.
 2. **Daily Scrum (Seguimiento diario):** Sincronización breve para evaluar el progreso diario e identificar posibles bloqueos técnicos.
 3. **Sprint Review (Revisión):** Demostración práctica de 3 minutos al cierre del Sprint para validar el incremento generado (`v0.1.0-sprint1`) ante el cliente o comité evaluador.
-4. **Sprint Retrospective (Retrospectiva):** Análisis interno de mejora continua sobre las herramien
+4. **Sprint Retrospective (Retrospectiva):** Análisis interno de mejora continua sobre las herramientas (Git, IntelliJ) y el flujo de trabajo antes de iniciar el Sprint 2.
